@@ -50,6 +50,13 @@
       "observed_utc": "2026-12-11T09:28:48.487550+00:00"
     },
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T17:42:15.190019+00:00"
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "title": "Federal Reserve issues FOMC statement",
       "published": "Wed, 28 Oct 2026 18:00:00 GMT",
@@ -145,7 +152,7 @@
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
@@ -153,5 +160,5 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "updated_utc": "2026-12-11T09:30:55.903471+00:00"
+  "updated_utc": "2026-12-11T17:42:10.656169+00:00"
 }

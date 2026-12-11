@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-11T09:30:55.903471+00:00",
+  "run_utc": "2026-12-11T17:42:10.656169+00:00",
   "market": "ok",
   "feeds": [
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
