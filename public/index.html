@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c34"><meta name="description" content="무료 미국 ETF 가상투자 연구실">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>미국주식 AI 가상연구실</title>
+<style>
+:root{font-family:system-ui,-apple-system,'Noto Sans KR',sans-serif;color:#f0f4ff;background:#0b1223}
+*{box-sizing:border-box}body{margin:0;padding:18px;max-width:980px;margin-inline:auto}header{padding:26px 0 12px}h1{font-size:clamp(1.45rem,5vw,2.2rem);margin:0 0 8px}h2{font-size:1.05rem;margin:0 0 14px}.muted,small{color:#9db0c9}.chip{font-size:.77rem;background:#203250;color:#bdcfff;border-radius:999px;padding:5px 11px;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.card{background:#15223a;border:1px solid #2a3a57;border-radius:16px;padding:18px}.card p{margin:8px 0}.metric{font-size:1.6rem;font-weight:750;margin:9px 0}.negative{color:#ffa1a8}.positive{color:#79dbc2}section{margin:22px 0}table{width:100%;border-collapse:collapse;font-size:.86rem}th,td{padding:12px 8px;border-bottom:1px solid #2c3b53;text-align:left}td:nth-child(n+2),th:nth-child(n+2){text-align:right}.scroll{overflow:auto}a{color:#a6c7ff}button{font:inherit;color:white;background:#244d80;padding:9px 14px;border:0;border-radius:9px}footer{padding:26px 0;font-size:.8rem;color:#92a6c1}
+</style></head><body>
+<header><span class="chip">미국 시장 · 순방향 가상투자 · 공개 연구</span>
+<h1>AI 미국주식 가상투자 연구실</h1><p class="muted">시장 기준 M · 안정 S · 균형 B · 공격 G / 각 1,000만 원</p></header>
+<section class="card"><h2>데이터 수집 상태</h2><div id="status" class="muted">데이터를 불러오는 중…</div></section>
+<section><h2>모델별 가상 성과</h2><div class="grid" id="models"></div></section>
+<section class="card"><h2>성과 비교</h2><div class="scroll"><table><thead><tr><th>모델</th><th>누적 수익률</th><th>최대 낙폭</th><th>연율 변동성</th><th>리밸런싱</th></tr></thead><tbody id="comparison"></tbody></table></div></section>
+<section class="card"><h2>공식 시장 이슈 원장</h2><p class="muted">RSS 수집 이슈는 매매를 자동 결정하지 않습니다.</p><div id="events"></div></section>
+<footer>가상체결은 배당·분할 조정종가 기반의 후행 가격 대용치이며 실제 주문 체결가격이 아닙니다. 무료 데이터 수집은 지연·차단될 수 있습니다. 이 연구실은 실제 증권 주문 기능이 없습니다.<p><a href="https://github.com/miu85226-byte/us-invest-research">원본 데이터와 소스코드</a></p></footer>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=v=>typeof v==="number"?v.toLocaleString("ko-KR",{maximumFractionDigits:2}):"—";
+const names={M:"시장 기준",S:"안정 추구",B:"균형 추구",G:"공격 추구"};
+async function get(path){const res=await fetch(path+"?r="+Date.now(),{cache:"no-store"});if(!res.ok)throw Error(path+": HTTP "+res.status);return res.json()}
+function put(node,tag,str,cls){let x=document.createElement(tag);x.textContent=str;if(cls)x.className=cls;node.append(x);return x}
+async function load(){
+ try{
+ const [status,report,events]=await Promise.all([get("./data/status.json"),get("./data/report.json"),get("./data/events.json")]);
+ $("status").replaceChildren();
+ const ok=status.market==="ok", state=report.market_asof||"없음";
+ put($("status"),"p",(ok?"정상 실행":"시세 수집 실패 또는 미시작")+" · 최신 기준일: "+state);
+ put($("status"),"small","작업 시각(UTC): "+(status.run_utc||"미확인")+" / "+(status.market||"미확인"));
+ $("models").replaceChildren();$("comparison").replaceChildren();
+ for(const [code,name] of Object.entries(names)){
+  const m=report.models?.[code]||{},active=m.status==="active";
+  const card=put($("models"),"div","","card");
+  put(card,"h2",code+" · "+name);
+  put(card,"div",active?fmt(m.return_pct)+"%":"가상매수 대기","metric "+(m.return_pct<0?"negative":"positive"));
+  put(card,"small",active?"평가액 "+fmt(m.nav_krw)+"원 · "+m.asof:"첫 정상 시세 수집 이후 새 거래일부터 시작");
+  const tr=document.createElement("tr");put(tr,"td",code+" · "+name);
+  for(const v of [active?fmt(m.return_pct)+"%":"—",active?fmt(m.max_drawdown_pct)+"%":"—",active?fmt(m.annual_volatility_pct)+"%":"—",active?fmt(m.rebalance_count):"—"])put(tr,"td",v);
+  $("comparison").append(tr);
+ }
+ const eventbox=$("events");eventbox.replaceChildren();
+ const items=(events.items||[]).slice(-12).reverse();
+ if(!items.length)put(eventbox,"p","등록된 이슈 없음","muted");
+ for(const item of items){
+  const p=put(eventbox,"p","");
+  const a=document.createElement("a");a.textContent=item.title||item.url;
+  if(/^https:\/\//.test(item.url||"")){a.href=item.url;a.target="_blank";a.rel="noopener noreferrer"}p.append(a);
+  put(p,"small"," · "+(item.published||"게시일 미확인"));
+ }
+ }catch(err){
+ $("status").textContent="보고서 파일을 아직 읽을 수 없습니다: "+err.message;
+ $("models").textContent="GitHub Actions 첫 실행 및 Pages 배포 여부를 확인해 주세요.";
+ }
+}
+load();
+if("serviceWorker"in navigator)navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script></body></html>
