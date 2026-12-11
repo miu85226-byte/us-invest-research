@@ -1,5 +1,12 @@
 name: US paper research and mobile report
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'research.py'
+      - 'requirements.txt'
+      - '.github/workflows/research.yml'
+      - 'public/**'
   workflow_dispatch:
   schedule:
     - cron: '27 1 * * 2-6'
