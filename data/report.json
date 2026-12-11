@@ -1,0 +1,18 @@
+{
+  "models": {
+    "M": {
+      "status": "awaiting_new_market_session"
+    },
+    "S": {
+      "status": "awaiting_new_market_session"
+    },
+    "B": {
+      "status": "awaiting_new_market_session"
+    },
+    "G": {
+      "status": "awaiting_new_market_session"
+    }
+  },
+  "market_asof": null,
+  "warning": "No verified paper execution has occurred yet."
+}
