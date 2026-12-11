@@ -1,0 +1,17 @@
+{
+  "name": "AI 미국주식 가상투자 연구실",
+  "short_name": "미국주식 연구실",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1223",
+  "theme_color": "#101c34",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
