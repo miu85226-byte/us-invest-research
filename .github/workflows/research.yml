@@ -1,4 +1,5 @@
 name: US paper research and mobile report
+# Pages owner setting confirmed; redeploy the mobile dashboard.
 on:
   push:
     branches: [main]
