@@ -1,0 +1,19 @@
+{
+  "generated_utc": "2026-12-11T17:47:28.043871+00:00",
+  "version": "N-event-caution-v1",
+  "model": "N",
+  "initial_krw": 10000000,
+  "signal_rule": "10 percentage points VOO to SGOV for a recently observed Fed monetary event; S model otherwise",
+  "news_observations": 21,
+  "category_counts": {
+    "other": 14,
+    "financial_regulation": 2,
+    "monetary_policy": 5
+  },
+  "risk_signal_events": 0,
+  "metrics": {
+    "status": "awaiting_new_market_session"
+  },
+  "market_asof": "2026-12-10",
+  "warning": "Experimental hypothesis, not predictive news AI. Adjusted-close proxy fills; no live orders."
+}

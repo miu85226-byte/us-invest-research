@@ -1,0 +1,110 @@
+{
+  "updated_utc": "2026-12-11T17:47:28.043871+00:00",
+  "reactions": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "category": "financial_regulation",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "category": "financial_regulation",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "category": "other",
+      "status": "awaiting_future_session"
+    }
+  ]
+}
