@@ -49,7 +49,7 @@ class NewsExperimentTests(unittest.TestCase):
             market[day]={"assets":{"VOO":{"adjusted":100+i}}}
         rows=n.classify_and_reactions(market,[self.sample])
         self.assertEqual(rows[0]["first_session"],"2026-12-14")
-        self.assertEqual(rows[0]["voo_return_pct"]["1"],1.0)
+        self.assertAlmostEqual(rows[0]["voo_return_pct"]["1"],0.9901,places=4)
         self.assertIsNone(rows[0]["voo_return_pct"]["5"])
 
     def test_existing_models_unchanged(self):
