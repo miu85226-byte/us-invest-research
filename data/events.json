@@ -1,5 +1,157 @@
 {
-  "items": [],
-  "sources": [],
-  "updated_utc": null
+  "items": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
+      "title": "Agencies extend comment period for proposed third-party risk management guidance",
+      "published": "Fri, 13 Nov 2026 21:15:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487555+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487536+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487539+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "published": "Thu, 10 Dec 2026 16:45:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487506+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
+      "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
+      "published": "Thu, 5 Nov 2026 16:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487567+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "published": "Thu, 12 Nov 2026 16:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487562+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "published": "Thu, 19 Nov 2026 16:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487550+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487571+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "published": "Thu, 12 Nov 2026 17:45:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487560+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "published": "Wed, 18 Nov 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487553+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "published": "Tue, 24 Nov 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487542+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "title": "Federal Reserve issues FOMC statement",
+      "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487524+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487528+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+      "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+      "published": "Thu, 29 Oct 2026 20:30:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487569+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "published": "Mon, 9 Nov 2026 21:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487564+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487531+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "published": "Thu, 12 Nov 2026 18:30:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487557+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "published": "Fri, 20 Nov 2026 15:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487547+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "published": "Fri, 20 Nov 2026 21:15:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487545+00:00"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-11T09:28:48.487534+00:00"
+    }
+  ],
+  "sources": [
+    {
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "new": 20
+    },
+    {
+      "source": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "updated_utc": "2026-12-11T09:28:45.681750+00:00"
 }

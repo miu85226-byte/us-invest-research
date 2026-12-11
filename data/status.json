@@ -1,5 +1,18 @@
 {
-  "market": "not_started",
-  "run_utc": null,
-  "message": "GitHub workflow has not yet completed a market data run."
+  "run_utc": "2026-12-11T09:28:45.681750+00:00",
+  "market": "ok",
+  "feeds": [
+    {
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "status": "ok",
+      "new": 20
+    },
+    {
+      "source": "https://www.bls.gov/feed/bls_latest.rss",
+      "status": "error",
+      "reason": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "market_asof": "2026-12-10",
+  "note": "A failed market run preserves the last verified paper ledger."
 }

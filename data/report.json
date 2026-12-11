@@ -1,4 +1,7 @@
 {
+  "generated_utc": "2026-12-11T09:28:45.681750+00:00",
+  "market_asof": "2026-12-10",
+  "first_signal_session": "2026-12-10",
   "models": {
     "M": {
       "status": "awaiting_new_market_session"
@@ -13,6 +16,12 @@
       "status": "awaiting_new_market_session"
     }
   },
-  "market_asof": null,
-  "warning": "No verified paper execution has occurred yet."
+  "model_names": {
+    "M": "S&P500 기준",
+    "S": "안정 추구",
+    "B": "균형 추구",
+    "G": "공격 추구"
+  },
+  "value_model_V": "Research only, not traded: point-in-time financial fundamentals missing",
+  "warning": "Adjusted closes are retrospective total-return proxies, not attainable market fills. 0.1% turnover cost, taxes excluded. No live orders."
 }
