@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'research.py'
+      - 'news_research.py'
+      - 'test_news_research.py'
       - 'requirements.txt'
       - '.github/workflows/research.yml'
       - 'public/**'
@@ -41,8 +43,12 @@ jobs:
               assert abs(sum(weights.values())-1)<1e-8, (model,weights)
           assert research.evaluate({},'9999-12-31',{}) == {m:[] for m in research.MODELS}
           PY
+      - name: Verify point-in-time news experiments
+        run: python -m unittest -v test_news_research.py
       - name: Run market research and preserve status
         run: python research.py
+      - name: Run independent news-model paper study
+        run: python news_research.py
       - name: Commit paper observations
         run: |
           git config user.name 'github-actions[bot]'
@@ -55,7 +61,7 @@ jobs:
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p public/data
-          cp data/report.json data/status.json data/events.json public/data/
+          cp data/report.json data/status.json data/events.json data/news_report.json data/news_reactions.json public/data/
       - name: Configure Pages if enabled
         id: pages_config
         uses: actions/configure-pages@v5
