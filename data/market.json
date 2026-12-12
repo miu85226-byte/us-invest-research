@@ -71441,6 +71441,16 @@
       "day": "2026-08-12",
       "detected_utc": "2026-12-12T03:05:43.557482+00:00",
       "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-08-14",
+      "detected_utc": "2026-12-12T15:41:00.497204+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-09-09",
+      "detected_utc": "2026-12-12T15:41:00.497204+00:00",
+      "note": "Vendor revision detected; original observation retained"
     }
   ]
 }
