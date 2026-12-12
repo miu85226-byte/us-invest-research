@@ -1,19 +1,55 @@
 {
-  "generated_utc": "2026-12-11T17:47:23.577453+00:00",
-  "market_asof": "2026-12-10",
+  "generated_utc": "2026-12-12T03:05:43.557482+00:00",
+  "market_asof": "2026-12-11",
   "first_signal_session": "2026-12-10",
   "models": {
     "M": {
-      "status": "awaiting_new_market_session"
+      "status": "active",
+      "asof": "2026-12-11",
+      "nav_krw": 9990009.99,
+      "return_pct": -0.1,
+      "max_drawdown_pct": -0.1,
+      "annual_volatility_pct": null,
+      "monthly_nav": {
+        "2026-12": 9990009.99
+      },
+      "rebalance_count": 1
     },
     "S": {
-      "status": "awaiting_new_market_session"
+      "status": "active",
+      "asof": "2026-12-11",
+      "nav_krw": 9990009.99,
+      "return_pct": -0.1,
+      "max_drawdown_pct": -0.1,
+      "annual_volatility_pct": null,
+      "monthly_nav": {
+        "2026-12": 9990009.99
+      },
+      "rebalance_count": 1
     },
     "B": {
-      "status": "awaiting_new_market_session"
+      "status": "active",
+      "asof": "2026-12-11",
+      "nav_krw": 9990009.99,
+      "return_pct": -0.1,
+      "max_drawdown_pct": -0.1,
+      "annual_volatility_pct": null,
+      "monthly_nav": {
+        "2026-12": 9990009.99
+      },
+      "rebalance_count": 1
     },
     "G": {
-      "status": "awaiting_new_market_session"
+      "status": "active",
+      "asof": "2026-12-11",
+      "nav_krw": 9990009.99,
+      "return_pct": -0.1,
+      "max_drawdown_pct": -0.1,
+      "annual_volatility_pct": null,
+      "monthly_nav": {
+        "2026-12": 9990009.99
+      },
+      "rebalance_count": 1
     }
   },
   "model_names": {
