@@ -25,8 +25,12 @@ def write(name,data):
     os.replace(tmp,f)
 def prices():
     # Exclude ongoing New York calendar day to prevent incomplete bar usage.
-    ny_today=dt.datetime.now(ZoneInfo("America/New_York")).date()
-    end=ny_today.isoformat()
+    now_ny=dt.datetime.now(ZoneInfo("America/New_York"))
+    ny_today=now_ny.date()
+    # NY 18:30 or later: regular 16:00 session has closed and vendor bars
+    # may be finalized. Earlier: exclude the still-open NY date.
+    cutoff_date=ny_today if (now_ny.hour, now_ny.minute)<(18,30) else ny_today+dt.timedelta(days=1)
+    end=cutoff_date.isoformat()
     raw={}
     for symbol in ALL:
         h=yf.Ticker(symbol).history(period="3y",auto_adjust=False,actions=True)
