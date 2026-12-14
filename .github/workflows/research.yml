@@ -7,6 +7,8 @@ on:
       - 'research.py'
       - 'news_research.py'
       - 'test_news_research.py'
+      - 'adaptive_risk.py'
+      - 'test_adaptive_risk.py'
       - 'requirements.txt'
       - '.github/workflows/research.yml'
       - 'public/**'
@@ -45,6 +47,8 @@ jobs:
           PY
       - name: Verify point-in-time news experiments
         run: python -m unittest -v test_news_research.py
+      - name: Verify adaptive risk overlay
+        run: python -m unittest -v test_adaptive_risk.py
       - name: Run market research and preserve status
         run: python research.py
       - name: Run independent news-model paper study
