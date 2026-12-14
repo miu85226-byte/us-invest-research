@@ -65,7 +65,7 @@ jobs:
       - name: Prepare GitHub Pages site
         run: |
           mkdir -p public/data
-          cp data/report.json data/status.json data/events.json data/news_report.json data/news_reactions.json public/data/
+          cp data/forward.json data/report.json data/status.json data/events.json data/news_report.json data/news_reactions.json public/data/
       - name: Configure Pages if enabled
         id: pages_config
         uses: actions/configure-pages@v5
