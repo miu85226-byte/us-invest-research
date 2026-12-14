@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-12T15:41:00.497204+00:00",
-  "market": "ok",
+  "run_utc": "2026-12-14T05:46:28.119973+00:00",
+  "market": "failed: Incomplete sessions: ['2023-12-12: missing FX', '2023-12-13: missing FX']; total=2",
   "feeds": [
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
