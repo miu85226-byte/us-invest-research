@@ -1,53 +1,53 @@
 {
-  "generated_utc": "2026-12-12T15:41:00.497204+00:00",
-  "market_asof": "2026-12-11",
+  "generated_utc": "2026-12-15T20:27:23.957792+00:00",
+  "market_asof": "2026-12-14",
   "first_signal_session": "2026-12-10",
   "models": {
     "M": {
       "status": "active",
-      "asof": "2026-12-11",
-      "nav_krw": 9990009.99,
-      "return_pct": -0.1,
-      "max_drawdown_pct": -0.1,
-      "annual_volatility_pct": null,
+      "asof": "2026-12-14",
+      "nav_krw": 9856556.65,
+      "return_pct": -1.434,
+      "max_drawdown_pct": -1.434,
+      "annual_volatility_pct": 13.874,
       "monthly_nav": {
-        "2026-12": 9990009.99
+        "2026-12": 9856556.65
       },
       "rebalance_count": 1
     },
     "S": {
       "status": "active",
-      "asof": "2026-12-11",
-      "nav_krw": 9990009.99,
-      "return_pct": -0.1,
-      "max_drawdown_pct": -0.1,
-      "annual_volatility_pct": null,
+      "asof": "2026-12-14",
+      "nav_krw": 9953273.46,
+      "return_pct": -0.467,
+      "max_drawdown_pct": -0.467,
+      "annual_volatility_pct": 3.006,
       "monthly_nav": {
-        "2026-12": 9990009.99
+        "2026-12": 9953273.46
       },
       "rebalance_count": 1
     },
     "B": {
       "status": "active",
-      "asof": "2026-12-11",
-      "nav_krw": 9990009.99,
-      "return_pct": -0.1,
-      "max_drawdown_pct": -0.1,
-      "annual_volatility_pct": null,
+      "asof": "2026-12-14",
+      "nav_krw": 9937645.08,
+      "return_pct": -0.624,
+      "max_drawdown_pct": -0.624,
+      "annual_volatility_pct": 4.762,
       "monthly_nav": {
-        "2026-12": 9990009.99
+        "2026-12": 9937645.08
       },
       "rebalance_count": 1
     },
     "G": {
       "status": "active",
-      "asof": "2026-12-11",
-      "nav_krw": 9990009.99,
-      "return_pct": -0.1,
-      "max_drawdown_pct": -0.1,
-      "annual_volatility_pct": null,
+      "asof": "2026-12-14",
+      "nav_krw": 9944213.05,
+      "return_pct": -0.558,
+      "max_drawdown_pct": -0.558,
+      "annual_volatility_pct": 4.024,
       "monthly_nav": {
-        "2026-12": 9990009.99
+        "2026-12": 9944213.05
       },
       "rebalance_count": 1
     }

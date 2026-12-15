@@ -1,6 +1,6 @@
 {
-  "run_utc": "2026-12-14T08:24:45.028713+00:00",
-  "market": "failed: Incomplete sessions: ['2023-12-12: missing FX', '2023-12-13: missing FX']; total=2",
+  "run_utc": "2026-12-15T20:27:23.957792+00:00",
+  "market": "ok",
   "feeds": [
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
@@ -13,6 +13,6 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "market_asof": "2026-12-11",
+  "market_asof": "2026-12-14",
   "note": "A failed market run preserves the last verified paper ledger."
 }
