@@ -48,6 +48,60 @@
       ],
       "fx_date": "2026-12-14",
       "version": "N-event-caution-v1"
+    },
+    {
+      "date": "2026-12-15",
+      "nav_krw": 9971785.33,
+      "units": {
+        "SGOV": 44.95945391035854,
+        "BND": 26.403335317609237,
+        "IAU": 16.172987284329373
+      },
+      "cash": 0.0,
+      "rebalance": false,
+      "fee_krw": 0.0,
+      "target": {
+        "SGOV": 0.6,
+        "BND": 0.25,
+        "IAU": 0.15
+      },
+      "signal_date": "2026-12-14",
+      "signal_observed_urls": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+      ],
+      "fx_date": "2026-12-15",
+      "version": "N-event-caution-v1"
+    },
+    {
+      "date": "2026-12-16",
+      "nav_krw": 10081161.68,
+      "units": {
+        "SGOV": 44.95945391035854,
+        "BND": 26.403335317609237,
+        "IAU": 16.172987284329373
+      },
+      "cash": 0.0,
+      "rebalance": false,
+      "fee_krw": 0.0,
+      "target": {
+        "SGOV": 0.6,
+        "BND": 0.25,
+        "IAU": 0.15
+      },
+      "signal_date": "2026-12-15",
+      "signal_observed_urls": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+      ],
+      "fx_date": "2026-12-16",
+      "version": "N-event-caution-v1"
     }
   ]
 }

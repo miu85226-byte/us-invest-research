@@ -67949,6 +67949,186 @@
       },
       "fx": 1323.31994629,
       "fx_date": "2026-12-14"
+    },
+    "2026-12-15": {
+      "assets": {
+        "VOO": {
+          "adjusted": 633.02001953,
+          "close": 633.02001953,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "VXUS": {
+          "adjusted": 76.58999634,
+          "close": 76.58999634,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "BND": {
+          "adjusted": 71.55000305,
+          "close": 71.55000305,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SGOV": {
+          "adjusted": 100.56999969,
+          "close": 100.56999969,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IAU": {
+          "adjusted": 69.56999969,
+          "close": 69.56999969,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "QQQ": {
+          "adjusted": 626.5300293,
+          "close": 626.5300293,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLK": {
+          "adjusted": 152.0,
+          "close": 152.0,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SMH": {
+          "adjusted": 409.57998657,
+          "close": 409.57998657,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IWM": {
+          "adjusted": 256.57000732,
+          "close": 256.57000732,
+          "dividend": 1.054,
+          "split": 0.0
+        },
+        "XLF": {
+          "adjusted": 52.81000137,
+          "close": 52.81000137,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLE": {
+          "adjusted": 56.95999908,
+          "close": 56.95999908,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLI": {
+          "adjusted": 159.19000244,
+          "close": 159.19000244,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLY": {
+          "adjusted": 113.66000366,
+          "close": 113.66000366,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLV": {
+          "adjusted": 175.88999939,
+          "close": 175.88999939,
+          "dividend": 0.0,
+          "split": 0.0
+        }
+      },
+      "fx": 1323.23999023,
+      "fx_date": "2026-12-15"
+    },
+    "2026-12-16": {
+      "assets": {
+        "VOO": {
+          "adjusted": 639.83001709,
+          "close": 639.83001709,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "VXUS": {
+          "adjusted": 76.91000366,
+          "close": 76.91000366,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "BND": {
+          "adjusted": 71.37999725,
+          "close": 71.37999725,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SGOV": {
+          "adjusted": 100.58000183,
+          "close": 100.58000183,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IAU": {
+          "adjusted": 68.73000336,
+          "close": 68.73000336,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "QQQ": {
+          "adjusted": 638.94000244,
+          "close": 638.94000244,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLK": {
+          "adjusted": 156.53999329,
+          "close": 156.53999329,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SMH": {
+          "adjusted": 432.29000854,
+          "close": 432.29000854,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IWM": {
+          "adjusted": 258.54000854,
+          "close": 258.54000854,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLF": {
+          "adjusted": 53.16999817,
+          "close": 53.16999817,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLE": {
+          "adjusted": 57.18999863,
+          "close": 57.18999863,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLI": {
+          "adjusted": 160.11999512,
+          "close": 160.11999512,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLY": {
+          "adjusted": 113.33000183,
+          "close": 113.33000183,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLV": {
+          "adjusted": 176.33999634,
+          "close": 176.33999634,
+          "dividend": 0.0,
+          "split": 0.0
+        }
+      },
+      "fx": 1340.89001465,
+      "fx_date": "2026-12-16"
     }
   },
   "revisions": [
@@ -71540,6 +71720,191 @@
     {
       "day": "2026-09-09",
       "detected_utc": "2026-12-12T15:41:00.497204+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-07",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-08",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-09",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-14",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-19",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-20",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-10-23",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-02",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-03",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-04",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-05",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-06",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-09",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-10",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-11",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-12",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-13",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-16",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-17",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-18",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-19",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-20",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-23",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-24",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-25",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-27",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-11-30",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-01",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-02",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-03",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-04",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-07",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-08",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-09",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-10",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-11",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
+      "note": "Vendor revision detected; original observation retained"
+    },
+    {
+      "day": "2026-12-14",
+      "detected_utc": "2026-12-17T07:24:51.819729+00:00",
       "note": "Vendor revision detected; original observation retained"
     }
   ]

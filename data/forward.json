@@ -31,6 +31,34 @@
         "signal_date": null,
         "fx_date": "2026-12-14",
         "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-15",
+        "nav_krw": 9732957.64,
+        "cash": 0.0,
+        "units": {
+          "VOO": 11.619535593268576
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-15",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-16",
+        "nav_krw": 9968883.9,
+        "cash": 0.0,
+        "units": {
+          "VOO": 11.619535593268576
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-16",
+        "version": "v6-momentum-20261211"
       }
     ],
     "S": [
@@ -68,6 +96,38 @@
         "fee_krw": 0.0,
         "signal_date": null,
         "fx_date": "2026-12-14",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-15",
+        "nav_krw": 9971785.33,
+        "cash": 0.0,
+        "units": {
+          "SGOV": 44.95945391035854,
+          "BND": 26.403335317609237,
+          "IAU": 16.172987284329373
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-15",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-16",
+        "nav_krw": 10081161.68,
+        "cash": 0.0,
+        "units": {
+          "SGOV": 44.95945391035854,
+          "BND": 26.403335317609237,
+          "IAU": 16.172987284329373
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-16",
         "version": "v6-momentum-20261211"
       }
     ],
@@ -110,6 +170,40 @@
         "signal_date": null,
         "fx_date": "2026-12-14",
         "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-15",
+        "nav_krw": 9897514.25,
+        "cash": 0.0,
+        "units": {
+          "VOO": 2.904883898317144,
+          "VXUS": 9.627466360414468,
+          "BND": 26.403335317609237,
+          "SGOV": 29.972969273572364
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-15",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-16",
+        "nav_krw": 10054572.18,
+        "cash": 0.0,
+        "units": {
+          "VOO": 2.904883898317144,
+          "VXUS": 9.627466360414468,
+          "BND": 26.403335317609237,
+          "SGOV": 29.972969273572364
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-16",
+        "version": "v6-momentum-20261211"
       }
     ],
     "G": [
@@ -150,6 +244,40 @@
         "fee_krw": 0.0,
         "signal_date": null,
         "fx_date": "2026-12-14",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-15",
+        "nav_krw": 9892384.65,
+        "cash": 0.0,
+        "units": {
+          "XLV": 4.198403598559714,
+          "XLE": 12.809342773541493,
+          "XLF": 13.87305319393724,
+          "SGOV": 52.45269622875163
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-15",
+        "version": "v6-momentum-20261211"
+      },
+      {
+        "date": "2026-12-16",
+        "nav_krw": 10038218.12,
+        "cash": 0.0,
+        "units": {
+          "XLV": 4.198403598559714,
+          "XLE": 12.809342773541493,
+          "XLF": 13.87305319393724,
+          "SGOV": 52.45269622875163
+        },
+        "rebalance": false,
+        "target": null,
+        "fee_krw": 0.0,
+        "signal_date": null,
+        "fx_date": "2026-12-16",
         "version": "v6-momentum-20261211"
       }
     ]
