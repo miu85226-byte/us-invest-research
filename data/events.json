@@ -36,6 +36,13 @@
       "observed_utc": "2026-12-18T06:47:12.255885+00:00"
     },
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-22T07:38:45.636228+00:00"
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
       "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
       "published": "Thu, 5 Nov 2026 16:00:00 GMT",
@@ -173,7 +180,7 @@
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
@@ -181,5 +188,5 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "updated_utc": "2026-12-19T06:30:57.799602+00:00"
+  "updated_utc": "2026-12-22T07:38:42.323139+00:00"
 }

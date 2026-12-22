@@ -1,53 +1,53 @@
 {
-  "generated_utc": "2026-12-19T06:30:57.799602+00:00",
-  "market_asof": "2026-12-18",
+  "generated_utc": "2026-12-22T07:38:42.323139+00:00",
+  "market_asof": "2026-12-21",
   "first_signal_session": "2026-12-10",
   "models": {
     "M": {
       "status": "active",
-      "asof": "2026-12-18",
-      "nav_krw": 10433566.88,
-      "return_pct": 4.336,
+      "asof": "2026-12-21",
+      "nav_krw": 10489698.62,
+      "return_pct": 4.897,
       "max_drawdown_pct": -2.67,
-      "annual_volatility_pct": 34.967,
+      "annual_volatility_pct": 31.941,
       "monthly_nav": {
-        "2026-12": 10433566.88
+        "2026-12": 10489698.62
       },
       "rebalance_count": 1
     },
     "S": {
       "status": "active",
-      "asof": "2026-12-18",
-      "nav_krw": 10024985.3,
-      "return_pct": 0.25,
+      "asof": "2026-12-21",
+      "nav_krw": 10035288.19,
+      "return_pct": 0.353,
       "max_drawdown_pct": -1.436,
-      "annual_volatility_pct": 14.595,
+      "annual_volatility_pct": 13.328,
       "monthly_nav": {
-        "2026-12": 10024985.3
+        "2026-12": 10035288.19
       },
       "rebalance_count": 1
     },
     "B": {
       "status": "active",
-      "asof": "2026-12-18",
-      "nav_krw": 10129419.97,
-      "return_pct": 1.294,
+      "asof": "2026-12-21",
+      "nav_krw": 10167421.44,
+      "return_pct": 1.674,
       "max_drawdown_pct": -1.025,
-      "annual_volatility_pct": 18.351,
+      "annual_volatility_pct": 16.778,
       "monthly_nav": {
-        "2026-12": 10129419.97
+        "2026-12": 10167421.44
       },
       "rebalance_count": 1
     },
     "G": {
       "status": "active",
-      "asof": "2026-12-18",
-      "nav_krw": 10093126.65,
-      "return_pct": 0.931,
+      "asof": "2026-12-21",
+      "nav_krw": 10130426.22,
+      "return_pct": 1.304,
       "max_drawdown_pct": -1.076,
-      "annual_volatility_pct": 16.592,
+      "annual_volatility_pct": 15.199,
       "monthly_nav": {
-        "2026-12": 10093126.65
+        "2026-12": 10130426.22
       },
       "rebalance_count": 1
     }
