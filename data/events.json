@@ -180,7 +180,7 @@
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
@@ -188,5 +188,5 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "updated_utc": "2026-12-22T07:38:42.323139+00:00"
+  "updated_utc": "2026-12-23T07:24:05.247556+00:00"
 }
