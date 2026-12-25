@@ -1,53 +1,53 @@
 {
-  "generated_utc": "2026-12-24T07:31:34.674049+00:00",
-  "market_asof": "2026-12-23",
+  "generated_utc": "2026-12-25T07:45:35.637437+00:00",
+  "market_asof": "2026-12-24",
   "first_signal_session": "2026-12-10",
   "models": {
     "M": {
       "status": "active",
-      "asof": "2026-12-23",
-      "nav_krw": 10487141.07,
-      "return_pct": 4.871,
+      "asof": "2026-12-24",
+      "nav_krw": 10568648.99,
+      "return_pct": 5.686,
       "max_drawdown_pct": -2.67,
-      "annual_volatility_pct": 29.63,
+      "annual_volatility_pct": 27.96,
       "monthly_nav": {
-        "2026-12": 10487141.07
+        "2026-12": 10568648.99
       },
       "rebalance_count": 1
     },
     "S": {
       "status": "active",
-      "asof": "2026-12-23",
-      "nav_krw": 9992555.4,
-      "return_pct": -0.074,
+      "asof": "2026-12-24",
+      "nav_krw": 9999684.02,
+      "return_pct": -0.003,
       "max_drawdown_pct": -2.198,
-      "annual_volatility_pct": 12.823,
+      "annual_volatility_pct": 12.096,
       "monthly_nav": {
-        "2026-12": 9992555.4
+        "2026-12": 9999684.02
       },
       "rebalance_count": 1
     },
     "B": {
       "status": "active",
-      "asof": "2026-12-23",
-      "nav_krw": 10139685.35,
-      "return_pct": 1.397,
+      "asof": "2026-12-24",
+      "nav_krw": 10168514.45,
+      "return_pct": 1.685,
       "max_drawdown_pct": -1.512,
-      "annual_volatility_pct": 15.991,
+      "annual_volatility_pct": 15.09,
       "monthly_nav": {
-        "2026-12": 10139685.35
+        "2026-12": 10168514.45
       },
       "rebalance_count": 1
     },
     "G": {
       "status": "active",
-      "asof": "2026-12-23",
-      "nav_krw": 10123772.49,
-      "return_pct": 1.238,
+      "asof": "2026-12-24",
+      "nav_krw": 10155614.67,
+      "return_pct": 1.556,
       "max_drawdown_pct": -1.111,
-      "annual_volatility_pct": 13.946,
+      "annual_volatility_pct": 13.178,
       "monthly_nav": {
-        "2026-12": 10123772.49
+        "2026-12": 10155614.67
       },
       "rebalance_count": 1
     }
