@@ -236,6 +236,29 @@
       "signal_observed_urls": [],
       "fx_date": "2026-12-24",
       "version": "N-event-caution-v1"
+    },
+    {
+      "date": "2026-12-28",
+      "nav_krw": 9950641.95,
+      "units": {
+        "VOO": 2.74710859730068,
+        "SGOV": 26.08212147192064,
+        "BND": 26.425972348080997,
+        "IAU": 16.4579895270529
+      },
+      "cash": 0.0,
+      "rebalance": false,
+      "fee_krw": 0.0,
+      "target": {
+        "VOO": 0.25,
+        "SGOV": 0.35,
+        "BND": 0.25,
+        "IAU": 0.15
+      },
+      "signal_date": "2026-12-24",
+      "signal_observed_urls": [],
+      "fx_date": "2026-12-28",
+      "version": "N-event-caution-v1"
     }
   ]
 }
