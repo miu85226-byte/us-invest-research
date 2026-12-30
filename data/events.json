@@ -43,6 +43,13 @@
       "observed_utc": "2026-12-22T07:38:45.636228+00:00"
     },
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "published": "Tue, 29 Dec 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-30T08:02:22.505584+00:00"
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
       "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
       "published": "Thu, 5 Nov 2026 16:00:00 GMT",
@@ -180,7 +187,7 @@
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 0
+      "new": 1
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
@@ -188,5 +195,5 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "updated_utc": "2026-12-29T08:28:13.975795+00:00"
+  "updated_utc": "2026-12-30T08:02:19.940019+00:00"
 }
