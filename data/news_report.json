@@ -1,28 +1,28 @@
 {
-  "generated_utc": "2026-12-30T08:02:23.227510+00:00",
+  "generated_utc": "2026-12-31T08:02:17.478247+00:00",
   "version": "N-event-caution-v1",
   "model": "N",
   "initial_krw": 10000000,
   "signal_rule": "10 percentage points VOO to SGOV for a recently observed Fed monetary event; S model otherwise",
-  "news_observations": 26,
+  "news_observations": 27,
   "category_counts": {
     "other": 19,
     "financial_regulation": 2,
-    "monetary_policy": 5
+    "monetary_policy": 6
   },
   "risk_signal_events": 4,
   "metrics": {
     "status": "active",
-    "asof": "2026-12-29",
-    "nav_krw": 9947700.14,
-    "return_pct": -0.523,
-    "max_drawdown_pct": -2.198,
-    "annual_volatility_pct": 11.117,
+    "asof": "2026-12-30",
+    "nav_krw": 9867942.39,
+    "return_pct": -1.321,
+    "max_drawdown_pct": -2.98,
+    "annual_volatility_pct": 11.158,
     "monthly_nav": {
-      "2026-12": 9947700.14
+      "2026-12": 9867942.39
     },
     "rebalance_count": 2
   },
-  "market_asof": "2026-12-29",
+  "market_asof": "2026-12-30",
   "warning": "Experimental hypothesis, not predictive news AI. Adjusted-close proxy fills; no live orders."
 }

@@ -1,53 +1,53 @@
 {
-  "generated_utc": "2026-12-30T08:02:19.940019+00:00",
-  "market_asof": "2026-12-29",
+  "generated_utc": "2026-12-31T08:02:13.858554+00:00",
+  "market_asof": "2026-12-30",
   "first_signal_session": "2026-12-10",
   "models": {
     "M": {
       "status": "active",
-      "asof": "2026-12-29",
-      "nav_krw": 10516492.56,
-      "return_pct": 5.165,
+      "asof": "2026-12-30",
+      "nav_krw": 10371746.04,
+      "return_pct": 3.717,
       "max_drawdown_pct": -2.67,
-      "annual_volatility_pct": 25.82,
+      "annual_volatility_pct": 25.972,
       "monthly_nav": {
-        "2026-12": 10516492.56
+        "2026-12": 10371746.04
       },
       "rebalance_count": 1
     },
     "S": {
       "status": "active",
-      "asof": "2026-12-29",
-      "nav_krw": 9967901.42,
-      "return_pct": -0.321,
-      "max_drawdown_pct": -2.198,
-      "annual_volatility_pct": 11.091,
+      "asof": "2026-12-30",
+      "nav_krw": 9910414.91,
+      "return_pct": -0.896,
+      "max_drawdown_pct": -2.562,
+      "annual_volatility_pct": 10.894,
       "monthly_nav": {
-        "2026-12": 9967901.42
+        "2026-12": 9910414.91
       },
       "rebalance_count": 1
     },
     "B": {
       "status": "active",
-      "asof": "2026-12-29",
-      "nav_krw": 10150936.46,
-      "return_pct": 1.509,
-      "max_drawdown_pct": -1.512,
-      "annual_volatility_pct": 13.848,
+      "asof": "2026-12-30",
+      "nav_krw": 10072602.86,
+      "return_pct": 0.726,
+      "max_drawdown_pct": -1.538,
+      "annual_volatility_pct": 13.838,
       "monthly_nav": {
-        "2026-12": 10150936.46
+        "2026-12": 10072602.86
       },
       "rebalance_count": 1
     },
     "G": {
       "status": "active",
-      "asof": "2026-12-29",
-      "nav_krw": 10180302.83,
-      "return_pct": 1.803,
+      "asof": "2026-12-30",
+      "nav_krw": 10107719.21,
+      "return_pct": 1.077,
       "max_drawdown_pct": -1.111,
-      "annual_volatility_pct": 12.14,
+      "annual_volatility_pct": 12.231,
       "monthly_nav": {
-        "2026-12": 10180302.83
+        "2026-12": 10107719.21
       },
       "rebalance_count": 1
     }

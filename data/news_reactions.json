@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T08:02:23.227510+00:00",
+  "updated_utc": "2026-12-31T08:02:17.478247+00:00",
   "reactions": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
@@ -221,6 +221,11 @@
         "5": 4.9109,
         "20": null
       }
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "category": "monetary_policy",
+      "status": "awaiting_future_session"
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",

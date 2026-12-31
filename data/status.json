@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-30T08:02:19.940019+00:00",
+  "run_utc": "2026-12-31T08:02:13.858554+00:00",
   "market": "ok",
   "feeds": [
     {
@@ -13,6 +13,6 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "market_asof": "2026-12-29",
+  "market_asof": "2026-12-30",
   "note": "A failed market run preserves the last verified paper ledger."
 }

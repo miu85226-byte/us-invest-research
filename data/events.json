@@ -134,6 +134,13 @@
       "observed_utc": "2026-12-11T09:28:48.487528+00:00"
     },
     {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "published": "Wed, 30 Dec 2026 19:00:00 GMT",
+      "source": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "observed_utc": "2026-12-31T08:02:16.957309+00:00"
+    },
+    {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
       "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
       "published": "Thu, 29 Oct 2026 20:30:00 GMT",
@@ -195,5 +202,5 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "updated_utc": "2026-12-30T08:02:19.940019+00:00"
+  "updated_utc": "2026-12-31T08:02:13.858554+00:00"
 }

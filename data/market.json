@@ -68849,6 +68849,96 @@
       },
       "fx": 1337.14001465,
       "fx_date": "2026-12-29"
+    },
+    "2026-12-30": {
+      "assets": {
+        "VOO": {
+          "adjusted": 670.85998535,
+          "close": 670.85998535,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "VXUS": {
+          "adjusted": 77.56999969,
+          "close": 77.56999969,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "BND": {
+          "adjusted": 70.65000153,
+          "close": 70.65000153,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SGOV": {
+          "adjusted": 100.40000153,
+          "close": 100.40000153,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IAU": {
+          "adjusted": 66.09999847,
+          "close": 66.09999847,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "QQQ": {
+          "adjusted": 669.63000488,
+          "close": 669.63000488,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLK": {
+          "adjusted": 165.25,
+          "close": 165.25,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "SMH": {
+          "adjusted": 437.14001465,
+          "close": 437.14001465,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "IWM": {
+          "adjusted": 262.45001221,
+          "close": 262.45001221,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLF": {
+          "adjusted": 55.43000031,
+          "close": 55.43000031,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLE": {
+          "adjusted": 62.66999817,
+          "close": 62.66999817,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLI": {
+          "adjusted": 167.88999939,
+          "close": 167.88999939,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLY": {
+          "adjusted": 117.68000031,
+          "close": 117.68000031,
+          "dividend": 0.0,
+          "split": 0.0
+        },
+        "XLV": {
+          "adjusted": 180.69999695,
+          "close": 180.69999695,
+          "dividend": 0.0,
+          "split": 0.0
+        }
+      },
+      "fx": 1330.55004883,
+      "fx_date": "2026-12-30"
     }
   },
   "revisions": [
