@@ -1,11 +1,11 @@
 {
-  "run_utc": "2026-12-31T08:02:13.858554+00:00",
+  "run_utc": "2027-01-01T08:34:17.836566+00:00",
   "market": "ok",
   "feeds": [
     {
       "source": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ok",
-      "new": 1
+      "new": 0
     },
     {
       "source": "https://www.bls.gov/feed/bls_latest.rss",
@@ -13,6 +13,6 @@
       "reason": "HTTP Error 403: Forbidden"
     }
   ],
-  "market_asof": "2026-12-30",
+  "market_asof": "2026-12-31",
   "note": "A failed market run preserves the last verified paper ledger."
 }

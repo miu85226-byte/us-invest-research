@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T08:02:17.478247+00:00",
+  "generated_utc": "2027-01-01T08:34:22.667541+00:00",
   "version": "N-event-caution-v1",
   "model": "N",
   "initial_krw": 10000000,
@@ -13,16 +13,16 @@
   "risk_signal_events": 4,
   "metrics": {
     "status": "active",
-    "asof": "2026-12-30",
-    "nav_krw": 9867942.39,
-    "return_pct": -1.321,
+    "asof": "2026-12-31",
+    "nav_krw": 9868323.77,
+    "return_pct": -1.317,
     "max_drawdown_pct": -2.98,
-    "annual_volatility_pct": 11.158,
+    "annual_volatility_pct": 10.729,
     "monthly_nav": {
-      "2026-12": 9867942.39
+      "2026-12": 9868323.77
     },
-    "rebalance_count": 2
+    "rebalance_count": 3
   },
-  "market_asof": "2026-12-30",
+  "market_asof": "2026-12-31",
   "warning": "Experimental hypothesis, not predictive news AI. Adjusted-close proxy fills; no live orders."
 }

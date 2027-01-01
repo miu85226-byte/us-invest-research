@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T08:02:17.478247+00:00",
+  "updated_utc": "2027-01-01T08:34:22.667541+00:00",
   "reactions": [
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
@@ -69,14 +69,21 @@
       "status": "observation_only",
       "voo_return_pct": {
         "1": 0.7832,
-        "5": null,
+        "5": -1.5369,
         "20": null
       }
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "category": "other",
-      "status": "awaiting_future_session"
+      "first_session": "2026-12-31",
+      "source_observed_utc": "2026-12-30T08:02:22.505584+00:00",
+      "status": "observation_only",
+      "voo_return_pct": {
+        "1": null,
+        "5": null,
+        "20": null
+      }
     },
     {
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
